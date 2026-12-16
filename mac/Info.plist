@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>TinyMage</string>
+<key>CFBundleIdentifier</key><string>app.tinymage.viewer</string>
+<key>CFBundleName</key><string>TinyMage</string>
+<key>CFBundleIconFile</key><string>TinyMage.icns</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>CFBundleShortVersionString</key><string>1.1</string>
+<key>LSMinimumSystemVersion</key><string>12.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSDocumentsFolderUsageDescription</key><string>Browse the other images in this folder with the arrow keys.</string>
+<key>NSDesktopFolderUsageDescription</key><string>Browse the other images in this folder with the arrow keys.</string>
+<key>NSDownloadsFolderUsageDescription</key><string>Browse the other images in this folder with the arrow keys.</string>
+<key>NSRemovableVolumesUsageDescription</key><string>Browse the other images in this folder with the arrow keys.</string>
+<key>NSNetworkVolumesUsageDescription</key><string>Browse the other images in this folder with the arrow keys.</string>
+<key>NSPrincipalClass</key><string>NSApplication</string>
+<key>CFBundleDocumentTypes</key><array><dict>
+<key>CFBundleTypeName</key><string>Image</string>
+<key>CFBundleTypeRole</key><string>Viewer</string>
+<key>LSHandlerRank</key><string>Alternate</string>
+<key>LSItemContentTypes</key><array><string>public.image</string><string>org.webmproject.webp</string></array>
+</dict></array>
+</dict></plist>
